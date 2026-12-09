@@ -1,0 +1,11 @@
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[pager]
+	branch = false
+# Identity and commit signing live in ~/.gitconfig.local (not tracked).
+[include]
+	path = ~/.gitconfig.local

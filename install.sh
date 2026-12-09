@@ -26,6 +26,9 @@ mkdir -p "${HOME}/.claude"
 link_dotfiles ".claude/settings.json" "${HOME}/.claude/settings.json"
 link_dotfiles ".claude/CLAUDE.md" "${HOME}/.claude/CLAUDE.md"
 
+# git (identity/signing go in untracked ~/.gitconfig.local)
+link_dotfiles "git/gitconfig" "${HOME}/.gitconfig"
+
 # tmux
 link_dotfiles "tmux/tmux.conf" "${HOME}/.tmux.conf"
 
