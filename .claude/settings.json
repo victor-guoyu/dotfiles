@@ -63,7 +63,7 @@
       "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
       "### User-specific",
       "**Primary use of Claude Code**: software development — personal LeetCode practice repo (42 tracked files), plus occasional local editor/config debugging",
-      "**Trusted repo**: /Users/victorg/Documents/workspace/leetcode and its configured remote github.com:victor-guoyu/leetcode.git (private). Confidential material is fine in this private repo; secrets and sensitive data (personal & entrusted) are never cleared into any repo by its visibility (see Definitions).",
+      "**Trusted repo**: ~/Documents/workspace/leetcode (on any machine) and its configured remote github.com:victor-guoyu/leetcode.git (private). Confidential material is fine in this private repo; secrets and sensitive data (personal & entrusted) are never cleared into any repo by its visibility (see Definitions).",
       "**Org-specific CLIs**: None configured",
       "**Routine under user prefix**: no `<user>/` prefix conventions observed in this repo"
     ]
